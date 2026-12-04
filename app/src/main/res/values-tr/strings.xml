@@ -1,3 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Sağlıklı Pil Şarjı</string>
+    <string name="BatteryLevelNotifications">Pil seviyesi bildirimleri</string>
+    <string name="BatteryLowNotification">Düşük pil bildirimi</string>
+    <string name="BatteryHighNotification">Yüksek pil bildirimi</string>
+    <string name="Low">Düşük:</string>
+    <string name="High">Yüksek:</string>
+    <string name="CheckEvery">Denetim aralığı</string>
+    <string name="Min">dk.</string>
+    <string name="Save">Kaydet</string>
+    <string name="Reset">Sıfırla</string>
+    <string name="BatteryStatus">Pil durumu:</string>
+    <string name="BatteryLevel">Pil seviyesi:</string>
+    <string name="Charging">Şarj oluyor</string>
+    <string name="Discharging">Deşarj oluyor</string>
+    <string name="ConnectCharger">Şarj cihazını takın</string>
+    <string name="DisconnectCharger">Şarj cihazını çıkarın</string>
+    <string name="MessageOK">Her şey hazır! Şarj cihazını ne zaman takıp ne zaman çıkarmanız gerektiğini belirten bildirimler alacaksınız. Uygulamadan çıkabilirsiniz. \n\nUygulamanın işleyişine dair ek notlar: \n\nUygulama düşük pil tüketimi için optimize edilmiştir; arka planda çalışır ve pil seviyesini her 15 dakikada bir (yapılandırılabilir) denetler. Bu denetimlerin tam zamanlaması Android işletim sistemine bağlıdır; sistem bunları başka görevlerle birlikte planlayabilir ya da uyku modundayken erteleyebilir. Bu nedenle bildirim almadan önce pil seviyesi şarj sırasında yüksek eşiği biraz aşabilir veya deşarj sırasında düşük eşiğin biraz altına inebilir. \n\nUygulama, telefonunuz yeniden başlatıldıktan sonra arka planda çalışmaya devam etmelidir. Ancak bazı cihazlarda güvenlik ayarlarını açıp buna açıkça izin vermeniz gerekebilir. \n\nBazı uygun fiyatlı cihazlar, özellikle de işletim sistemi değiştirilmiş eski modeller, bir uygulama bellekten kaldırıldığında tüm arka plan hizmetlerini sonlandırır. Cihazınız bu gruptaysa, bunun olmasını önlemek için uygulamayı bellekte \'kilitlemeniz\' gerekir. Ayrıca uygulamanın pil optimizasyonundan hariç tutulduğundan emin olun.</string>
+    <string name="MessageNOK">Henüz hazır değilsiniz! Uygulamanın düzgün çalışabilmesi için gerekli izinleri vermeniz gerekiyor. Lütfen uygulamayı yeniden başlatın ya da sistem ayarlarınıza gidip bildirim izni verin.</string>
+    <string name="DonationTitle">Bu uygulama sizin desteğinize bağlı</string>
+    <string name="DonationContent">Bu uygulama ücretsiz, açık kaynaklıdır; reklam ya da izleyici içermez. Böyle kalması için, imkânınız varsa lütfen bugün bağış yapın:</string>
+    <string name="ShowSupport">Destek olun</string>
 </resources>
