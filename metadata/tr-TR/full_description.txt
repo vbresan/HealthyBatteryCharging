@@ -1,0 +1,8 @@
+Akıllı telefonunuzun veya tabletinizin pili daha uzun dayansın!
+
+Bir Li-ion pili şarj ederken hedeflenecek iyi aralık, tek seferde yaklaşık yüzde 40'tan 80'e kadardır. Gün boyunca yapılan çok sayıda kısa şarj ikinci en iyi seçenektir; düzenli olarak sıfırdan 100'e, sonra da 100'den sıfıra gitmek ise lityum iyon pilinizi en çok yoran kullanımdır.
+
+Sağlıklı Pil Şarjı, pil ömrünü iyileştirmek için telefonunuzu şarj cihazına ne zaman takıp ne zaman çıkarmanız gerektiğini size bildirir. Uygulama düşük pil tüketimi için optimize edilmiştir; arka planda çalışır ve pil seviyesini her 15 dakikada bir (yapılandırılabilir) denetler. Bu denetimlerin tam zamanlaması Android işletim sistemine bağlıdır; sistem bunları başka görevlerle birlikte planlayabilir ya da uyku modundayken erteleyebilir. Bu nedenle bildirim almadan önce pil seviyesi şarj sırasında yüksek eşiği biraz aşabilir veya deşarj sırasında düşük eşiğin biraz altına inebilir.
+
+Li-ion piller hakkında daha fazla teknik ayrıntı öğrenmek isteyenler için:
+https://batteryuniversity.com/learn/article/how_to_prolong_lithium_based_batteries
