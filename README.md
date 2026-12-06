@@ -49,7 +49,7 @@ Your contributions are greatly appreciated.
 
 #### Current translation status
 
-![Bar chart with current translation status](https://camo.githubusercontent.com/f7eca24a896214e5ddc90ba72a5e7d4df7e0248d3c179475fd042b19885f2252/68747470733a2f2f686f737465642e7765626c6174652e6f72672f7769646765742f6865616c7468792d626174746572792d6368617267696e672f6170702f686f72697a6f6e74616c2d6175746f2e737667 "Current translation status")
+![Bar chart with current translation status](https://hosted.weblate.org/widget/healthy-battery-charging/app/horizontal-auto.svg  "Current translation status")
 
 #### Notes to translators
 
