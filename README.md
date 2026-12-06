@@ -63,7 +63,7 @@ When translating metadata:
 #### Translators
 
 Big thanks to:
-* Arabic - **[islam2hamy](https://github.com/islam2hamy)**, Med
+* Arabic - **[islam2hamy](https://github.com/islam2hamy)**, Med, jonnysemon
 * Chinese (Simplified) - **[poipoipoipoipoipoipoipoipoi](https://github.com/poipoipoipoipoipoipoipoipoi)**, Assem Askarova
 * Chinese (Traditional) - **[shinebrillant](https://github.com/shinebrillant)**
 * Czech - **[Fjuro](https://github.com/fjuro)**
@@ -72,7 +72,7 @@ Big thanks to:
 * Estonian - Priit Jõerüüt
 * French - **[Ilithy](https://github.com/Ilithy)**
 * Galician - josé m
-* German - **[Maurits van der Zee](https://github.com/MauritsvanderZee)**
+* German - **[Maurits van der Zee](https://github.com/MauritsvanderZee)**, **[Ettore Atalan](https://github.com/Atalanttore)**
 * Hebrew - **[elid](https://github.com/elid34)**
 * Indonesian - wkzxdsh
 * Italian - **[albanobattistella](https://github.com/albanobattistella)**
@@ -84,9 +84,10 @@ Big thanks to:
 * Portuguese (Brazil) - **[AsmodeumX](https://github.com/AsmodeumX)**, **[Jose Delvani](https://github.com/jsdelvani)**, José Roberto, dedakir923
 * Russian - **[Korb](https://github.com/Korb)**, Lowri Olsen
 * Slovenian - **[Andrew Poženel](https://github.com/anderlli0053)**
-* Spanish - gallegonovato, **[Kamborio](https://github.com/Kamborio)**
+* Spanish - gallegonovato, **[Kamborio](https://github.com/Kamborio)**, Aoxiang
 * Tamil - **[தமிழ் நேரம்](https://github.com/TamilNeram)**
 * Toki Pona - Assem Askarova
+* Turkish - **[Hakan Yilmaz](https://github.com/HakanYilmazzz)**
 * Ukrainian - **[Korb](https://github.com/Korb)**, Lowri Olsen, Максим Горпиніч
 
 ## Alternative apps
