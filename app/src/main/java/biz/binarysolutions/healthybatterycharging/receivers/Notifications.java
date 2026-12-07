@@ -161,13 +161,9 @@ class Notifications {
         getManager(context).notify(0, notification);
     }
 
-    /**
-     *
-     * @param context
-     */
-    static void cancellAll(Context context) {
+    static void cancelAll(Context context) {
 
-        Logger.d(TAG, "cancellAll called");
+        Logger.d(TAG, "cancelAll called");
         getManager(context).cancelAll();
     }
 }

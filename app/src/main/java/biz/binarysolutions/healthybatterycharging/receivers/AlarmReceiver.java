@@ -61,7 +61,7 @@ public class AlarmReceiver extends BroadcastReceiver {
 		} else if (level <= batteryLow && !isCharging) {
 			Notifications.displayConnectChargerNotification(context);
 		} else {
-			Notifications.cancellAll(context);
+			Notifications.cancelAll(context);
 		}
 	}
 
