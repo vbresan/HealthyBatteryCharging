@@ -6,5 +6,6 @@
 * Fixing Show Support button glow
 * Handling missing activity for donation URL
 * Making BootReceiver non-exported to prevent unauthorized broadcasts
+* Improving accessibility labels
 * Adding Turkish translation
 * Updating Arabic, Czech, Estonian, German, Mandarin (Simplified), Portuguese (BR), Slovenian, Spanish translations
