@@ -1,7 +1,7 @@
 apply plugin: "com.android.application"
 
 android {
-    compileSdk 37
+    compileSdk = 37
     namespace "biz.binarysolutions.healthybatterycharging"
 
     compileOptions {
