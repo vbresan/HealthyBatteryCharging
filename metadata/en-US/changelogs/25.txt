@@ -1,4 +1,4 @@
-2.1.4 (2026.12.xx)
+2.2 (2026.12.07)
 
 * Improving notification scheduling on Android API 23+ devices.
 * Decoupling charging and plugged-in states.
