@@ -21,12 +21,12 @@ import biz.binarysolutions.healthybatterycharging.util.IntentUtil;
 import biz.binarysolutions.healthybatterycharging.util.Logger;
 import biz.binarysolutions.healthybatterycharging.util.NotificationChannelUtil;
 
-/**
- *
- */
 class Notifications {
 
     private static final String TAG = Notifications.class.getSimpleName();
+
+    private static final int NOTIFICATION_ID_LOW  = 0;
+    private static final int NOTIFICATION_ID_HIGH = 1;
 
     /**
      *
@@ -119,10 +119,6 @@ class Notifications {
         }
     }
 
-    /**
-     *
-     * @param context
-     */
     static void displayDisconnectChargerNotification(Context context) {
 
         Logger.d(TAG, "displayDisconnectChargerNotification called");
@@ -137,13 +133,12 @@ class Notifications {
         }
 
         notification.flags |= Notification.FLAG_ONLY_ALERT_ONCE;
-        getManager(context).notify(0, notification);
+
+        NotificationManager manager = getManager(context);
+        manager.cancel(NOTIFICATION_ID_LOW);
+        manager.notify(NOTIFICATION_ID_HIGH, notification);
     }
 
-    /**
-     *
-     * @param context
-     */
     static void displayConnectChargerNotification(Context context) {
 
         Logger.d(TAG, "displayConnectChargerNotification called");
@@ -158,16 +153,15 @@ class Notifications {
         }
 
         notification.flags |= Notification.FLAG_ONLY_ALERT_ONCE;
-        getManager(context).notify(0, notification);
+
+        NotificationManager manager = getManager(context);
+        manager.cancel(NOTIFICATION_ID_HIGH);
+        manager.notify(NOTIFICATION_ID_LOW, notification);
     }
 
-    /**
-     *
-     * @param context
-     */
-    static void cancellAll(Context context) {
+    static void cancelAll(Context context) {
 
-        Logger.d(TAG, "cancellAll called");
+        Logger.d(TAG, "cancelAll called");
         getManager(context).cancelAll();
     }
 }
