@@ -167,6 +167,8 @@
 			android:layout_height="wrap_content"
 			android:orientation="vertical"
 			android:paddingHorizontal="@dimen/padding"
+			android:clipChildren="false"
+			android:clipToPadding="false"
 			>
 
 			<LinearLayout
@@ -267,6 +269,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
 					android:layout_centerHorizontal="true"
+					android:layout_marginHorizontal="-100dp"
 					>
 					<ImageView
 						android:id="@+id/imageViewDonate"
