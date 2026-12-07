@@ -15,8 +15,6 @@ android {
         targetSdkVersion 34
         versionCode 25
         versionName "2.2"
-
-        setProperty("archivesBaseName", "$applicationId-$versionName")
     }
 
     buildTypes {
@@ -38,6 +36,10 @@ android {
         includeInApk false
         includeInBundle false
     }
+}
+
+base {
+    archivesName = "${android.defaultConfig.applicationId}-${android.defaultConfig.versionName}"
 }
 
 dependencies {
