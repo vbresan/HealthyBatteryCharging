@@ -2,6 +2,7 @@ package biz.binarysolutions.healthybatterycharging;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -139,7 +140,12 @@ public class MainActivity extends Activity {
 
 		Intent intent = new Intent(Intent.ACTION_VIEW);
 		intent.setData(Uri.parse(getString(R.string.DonationURL)));
-		startActivity(intent);
+
+		try {
+			startActivity(intent);
+		} catch (ActivityNotFoundException e) {
+			// do nothing
+		}
 	}
 
 	private void setButtonEnabled(Button button, boolean isEnabled) {
