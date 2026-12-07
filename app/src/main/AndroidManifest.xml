@@ -28,7 +28,7 @@
         <receiver
             android:name=".receivers.BootReceiver"
             android:enabled="true"
-            android:exported="true"
+            android:exported="false"
             >
             <intent-filter>
                 <!-- Keep them in sync with actions from BootReceiver.java -->
