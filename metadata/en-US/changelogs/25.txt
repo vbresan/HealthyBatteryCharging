@@ -1,5 +1,6 @@
 2.1.4 (2026.12.xx)
 
 * Improving notification scheduling on Android API 23+ devices.
+* Decoupling charging and plugged-in states.
 * Adding Turkish translation
 * Updating Arabic, Czech, Estonian, German, Mandarin (Simplified), Portuguese (BR), Slovenian, Spanish translations

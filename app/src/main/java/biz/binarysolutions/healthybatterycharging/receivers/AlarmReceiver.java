@@ -56,17 +56,17 @@ public class AlarmReceiver extends BroadcastReceiver {
 			return;
 		}
 
-		boolean isCharging = Battery.isCharging(batteryStatus);
-		int     level      = Battery.getBatteryLevel(batteryStatus);
+		boolean isConnected = Battery.isConnected(batteryStatus);
+		int     level       = Battery.getBatteryLevel(batteryStatus);
 
-		Logger.d(TAG, "is charging      : " + isCharging);
+		Logger.d(TAG, "is connected     : " + isConnected);
 		Logger.d(TAG, "battery level    : " + level);
 		Logger.d(TAG, "notification low : " + batteryLow);
 		Logger.d(TAG, "notification high: " + batteryHigh);
 
-		if (level >= batteryHigh && isCharging) {
+		if (level >= batteryHigh && isConnected) {
 			Notifications.displayDisconnectChargerNotification(context);
-		} else if (level <= batteryLow && !isCharging) {
+		} else if (level <= batteryLow && !isConnected) {
 			Notifications.displayConnectChargerNotification(context);
 		} else {
 			Notifications.cancellAll(context);

@@ -20,13 +20,19 @@ public class Battery {
 	public static boolean isCharging(Intent batteryStatus) {
 		
 		int status = batteryStatus.getIntExtra(BatteryManager.EXTRA_STATUS, -1);
-		
-		boolean isCharging = 
+
+		boolean isCharging =
 				status == BatteryManager.BATTERY_STATUS_CHARGING ||
                 status == BatteryManager.BATTERY_STATUS_FULL;
 
 		return isCharging;
-	}	
+	}
+
+	public static boolean isConnected(Intent batteryStatus) {
+
+		int status = batteryStatus.getIntExtra(BatteryManager.EXTRA_PLUGGED, -1);
+		return status != 0;
+	}
 
 	/**
 	 * 
